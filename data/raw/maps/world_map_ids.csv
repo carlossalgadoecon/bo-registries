@@ -1,0 +1,252 @@
+id,wb_code,map_name
+1,IDN,Indonesia
+2,MYS,Malaysia
+3,CHL,Chili
+4,BOL,Bolivia
+5,PER,Peru
+6,ARG,Argentina
+7,CYP,Siprus
+8,IND,India
+9,CHN,Republik Rakyat Tiongkok
+10,ISR,Israel
+11,PSE,Palestina
+12,LBN,Lebanon
+13,ETH,Ethiopia
+14,SSD,Sudan Selatan
+15,SOM,Somalia
+16,KEN,Kenya
+17,PAK,Pakistan
+18,MWI,Malawi
+19,TZA,Tanzania
+20,SYR,Suriah
+21,FRA,Perancis
+22,SUR,Suriname
+23,GUY,Guyana
+24,KOR,Korea Selatan
+25,PRK,Korea Utara
+26,MAR,Maroko
+27,CRI,Kosta Rika
+28,NIC,Nikaragua
+29,COG,Republik Kongo
+30,ZAR,Republik Demokratik Kongo
+31,BTN,Bhutan
+32,UKR,Ukraina
+33,BLR,Belarus
+34,NAM,Namibia
+35,ZAF,Afrika Selatan
+36,MAF,Saint Martin
+37,SXM,Sint Maarten
+38,OMN,Oman
+39,UZB,Uzbekistan
+40,KAZ,Kazakhstan
+41,TJK,Tajikistan
+42,LTU,Lituania
+43,BRA,Brasil
+44,URY,Uruguay
+45,MNG,Mongolia
+46,RUS,Rusia
+47,CZE,Republik Ceko
+48,DEU,Jerman
+49,EST,Estonia
+50,LVA,Latvia
+51,NOR,Norwegia
+52,SWE,Swedia
+53,FIN,Finlandia
+54,VNM,Vietnam
+55,KHM,Kamboja
+56,LUX,Luksemburg
+57,ARE,Uni Emirat Arab
+58,BEL,Belgia
+59,GEO,Georgia
+60,MKD,Republik Makedonia
+61,ALB,Albania
+62,AZE,Azerbaijan
+63,KSV,Kosovo
+64,TUR,Turki
+65,ESP,Spanyol
+66,LAO,Laos
+67,KGZ,Kirgizstan
+68,ARM,Armenia
+69,DNK,Denmark
+70,LBY,Libya
+71,TUN,Tunisia
+72,ROM,Rumania
+73,HUN,Hongaria
+74,SVK,Slowakia
+75,POL,Polandia
+76,IRL,Republik Irlandia
+77,GBR,Britania Raya
+78,GRC,Yunani
+79,ZMB,Zambia
+80,SLE,Sierra Leone
+81,GIN,Guinea
+82,LBR,Liberia
+83,CAF,Republik Afrika Tengah
+84,SDN,Sudan
+85,DJI,Djibouti
+86,ERI,Eritrea
+87,AUT,Austria
+88,IRQ,Irak
+89,ITA,Italia
+90,CHE,Swiss
+91,IRN,Iran
+92,LIE,Liechtenstein
+93,CIV,Pantai Gading
+94,SRB,Serbia
+95,MLI,Mali
+96,SEN,Senegal
+97,NGA,Nigeria
+98,BEN,Benin
+99,AGO,Angola
+100,HRV,Kroasia
+101,SVN,Slovenia
+102,QAT,Qatar
+103,SAU,Arab Saudi
+104,BWA,Botswana
+105,ZWE,Zimbabwe
+106,BGR,Bulgaria
+107,THA,Thailand
+108,SMR,San Marino
+109,HTI,Haiti
+110,DOM,Republik Dominika
+111,TCD,Chad
+112,KWT,Kuwait
+113,SLV,El Salvador
+114,GTM,Guatemala
+115,TMP,Timor Leste
+116,BRN,Brunei Darussalam
+117,MCO,Monako
+118,DZA,Aljazair
+119,MOZ,Mozambik
+120,SWZ,Swaziland
+121,BDI,Burundi
+122,RWA,Rwanda
+123,MMR,Myanmar
+124,BGD,Bangladesh
+125,ADO,Andorra
+126,AFG,Afganistan
+127,MNE,Montenegro
+128,BIH,Bosnia dan Herzegovina
+129,UGA,Uganda
+130,USA,Pangkalan Laut Teluk Guantanamo
+131,CUB,Kuba
+132,HND,Honduras
+133,ECU,Ekuador
+134,COL,Kolombia
+135,PRY,Paraguay
+136,PRT,Portugal
+137,MDA,Moldova
+138,TKM,Turkmenistan
+139,JOR,Yordania
+140,NPL,Nepal
+141,LSO,Lesotho
+142,CMR,Kamerun
+143,GAB,Gabon
+144,NER,Niger
+145,BFA,Burkina Faso
+146,TGO,Togo
+147,GHA,Ghana
+148,GNB,Guinea-Bissau
+149,GIB,Gibraltar
+150,USA,Amerika Serikat
+151,CAN,Kanada
+152,MEX,Meksiko
+153,BLZ,Belize
+154,PAN,Panama
+155,VEN,Venezuela
+156,PNG,Papua Nugini
+157,EGY,Mesir
+158,YEM,Yaman
+159,MRT,Mauritania
+160,GNQ,Guinea Khatulistiwa
+161,GMB,Gambia
+162,HKG,Hong Kong
+163,VAT,Vatikan
+164,AUS,Australia
+165,GRL,Greenland
+166,FJI,Fiji
+167,NCL,Kaledonia Baru
+168,MDG,Madagaskar
+169,PHL,Filipina
+170,LKA,Sri Lanka
+171,CUW,Curaçao
+172,ABW,Aruba
+173,BHS,Bahama
+174,TCA,Kepulauan Turks dan Caicos
+175,JPN,Jepang
+176,SPM,Saint Pierre dan Miquelon
+177,ISL,Islandia
+178,PCN,Kepulauan Pitcairn
+179,PYF,Polinesia Perancis
+180,ATF,Daratan Selatan dan Antarktika Perancis
+181,SYC,Seychelles
+182,KIR,Kiribati
+183,MHL,Kepulauan Marshall
+184,TTO,Trinidad dan Tobago
+185,GRD,Grenada
+186,VCT,Saint Vincent dan Grenadines
+187,BRB,Barbados
+188,LCA,Saint Lucia
+189,DMA,Dominika
+190,MSR,Montserrat
+191,ATG,Antigua dan Barbuda
+192,KNA,Saint Kitts dan Nevis
+193,VIR,Kepulauan Virgin Amerika Serikat
+194,BLM,Saint-Barthélemy
+195,PRI,Puerto Riko
+196,AIA,Anguilla
+197,VGB,Kepulauan Virgin Britania Raya
+198,JAM,Jamaika
+199,CYM,Kepulauan Cayman
+200,BMU,Bermuda
+201,HMD,Pulau Heard dan Kepulauan McDonald
+202,SHN,Saint Helena
+203,MUS,Mauritius
+204,COM,Komoro
+205,STP,Sao Tome dan Principe
+206,CPV,Tanjung Verde
+207,MLT,Malta
+208,JEY,Jersey
+209,GGY,Guernsey
+210,IMY,Pulau Man
+211,FRO,Kepulauan Faroe
+212,IOT,Wilayah Samudra Hindia Britania
+213,SGP,Singapura
+214,NFK,Pulau Norfolk
+215,COK,Kepulauan Cook
+216,TON,Tonga
+217,WLF,Wallis dan Futuna
+218,WSM,Samoa
+219,SLB,Kepulauan Solomon
+220,TUV,Tuvalu
+221,MDV,Maladewa
+222,NRU,Nauru
+223,FSM,Mikronesia
+224,SGS,Georgia Selatan dan Kepulauan Sandwich Selatan
+225,FLK,Kepulauan Falkland
+226,VUT,Vanuatu
+227,NIU,Niue
+228,ASM,Samoa Amerika
+229,PLW,Palau
+230,GUM,Guam
+231,MNP,Kepulauan Mariana Utara
+232,BHR,Bahrain
+233,FRA,Pulau Clipperton
+234,MAC,Makau
+235,BES,Belanda
+236,BES,Belanda
+237,BES,Belanda
+238,NLD,Belanda
+239,CCK,Wilayah Samudra Hindia Australia
+240,CXR,Wilayah Samudra Hindia Australia
+241,UMI,Kepulauan Terluar Kecil Amerika Serikat
+242,UMI,Kepulauan Terluar Kecil Amerika Serikat
+243,UMI,Kepulauan Terluar Kecil Amerika Serikat
+244,UMI,Kepulauan Terluar Kecil Amerika Serikat
+245,UMI,Kepulauan Terluar Kecil Amerika Serikat
+246,UMI,Kepulauan Terluar Kecil Amerika Serikat
+247,USA,Kepulauan Terluar Kecil Amerika Serikat
+248,UMI,Kepulauan Terluar Kecil Amerika Serikat
+249,UMI,Kepulauan Terluar Kecil Amerika Serikat
+250,TKL,Selandia Baru
+251,NZL,Selandia Baru

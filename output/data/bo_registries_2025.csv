@@ -1,0 +1,175 @@
+country,iso3,region,region_wb,income_group,income_2,developing,oecd,tax_haven,population_2024,live_bo,year_launched,public_access,tax_agency,agency_type,agency,register,who_can_access
+Afghanistan,AFG,Asia & Pacific,South Asia,Low income,Developing,TRUE,FALSE,FALSE,43372950,FALSE,,FALSE,FALSE,,,,
+Albania,ALB,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,2740502,TRUE,2021,TRUE,FALSE,Company registrar,"National Business Centre (Minister of Economy, Culture and Innovation)",Albania Register of Beneficiary Owners (RBO),General public
+Algeria,DZA,Middle East & North Africa,Middle East & North Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,46278751,TRUE,2023,TRUE,FALSE,Company registrar,National Centre for Trade Register,Public Register of Beneficial Owners of Algerian Legal Entities,Competent authorities | General public
+Angola,AGO,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,37804634,FALSE,,FALSE,FALSE,,,,
+Argentina,ARG,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,46936024,TRUE,2020,FALSE,TRUE,Tax agency,AdministraciÃ³n Federal de Ingresos PÃºblicos (AFIP),Public Beneficial Ownership Register,Registrar | Competent authorities
+Armenia,ARM,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,2777979,FALSE,,FALSE,FALSE,,,,
+Australia,AUS,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,TRUE,FALSE,26889126,FALSE,,FALSE,FALSE,,,,
+Austria,AUT,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,9144349,TRUE,2018,FALSE,FALSE,Other,Austrian Ministry of Finance,Austria Register of Beneficial Owners,Registrar | Competent authorities | Obliged entities | Non-competent authorities | Civil society | Non-obliged entities
+Azerbaijan,AZE,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,10162521,FALSE,,FALSE,FALSE,,,,
+Bahrain,BHR,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,1498712,FALSE,,FALSE,FALSE,,,,
+Bangladesh,BGD,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,174701211,FALSE,,FALSE,FALSE,,,,
+Belarus,BLR,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,9139221,FALSE,,FALSE,FALSE,,,,
+Belgium,BEL,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,TRUE,11851030,TRUE,2018,FALSE,FALSE,Other,General Administration of the Treasury (Federal Public Service Finance),Belgium UBO Register,Registrar | Competent authorities | Obliged entities | Non-obliged entities | Civil society
+Belize,BLZ,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,416656,TRUE,2023,FALSE,FALSE,Company registrar,Belize Companies and Corporate Affairs Registry,Online Business Registry System,Competent authorities | Obliged entities
+Benin,BEN,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,14080072,FALSE,,FALSE,FALSE,,,,
+Bhutan,BTN,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,792382,FALSE,,FALSE,FALSE,,,,
+Bolivia,BOL,Latin America & Caribbean,Latin America & Caribbean,Lower middle income,Developing,TRUE,FALSE,FALSE,12567336,FALSE,,FALSE,FALSE,,,,
+Bosnia and Herzegovina,BIH,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,3194378,FALSE,,FALSE,FALSE,,,,
+Botswana,BWA,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,2719694,TRUE,2019,TRUE,FALSE,Company registrar,Companies and Intellectual Property Authority (CIPA),Online Business Registration System (OBRS),Competent authorities | General public
+Brazil,BRA,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,217637297,TRUE,2017,FALSE,TRUE,Tax agency,"Brazilian Federal Revenue Service (Receita Federal do Brasil, RFB)",National Register of Legal Persons (CNPJ),Registrar | Competent authorities
+Brunei Darussalam,BRN,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,FALSE,FALSE,455858,TRUE,2021,FALSE,FALSE,Company registrar,Registry of Companies and Business Names (ROCBN),Central register of controllers (One Common Portal),Registrar | Competent authorities
+Bulgaria,BGR,Europe & North America,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,6378654,TRUE,2019,TRUE,FALSE,Company registrar,Commercial Registry,Bulgaria Commercial Register,Competent authorities | Registrar | General public
+Burkina Faso,BFA,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,23840247,FALSE,,FALSE,FALSE,,,,
+Burundi,BDI,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,13591657,FALSE,,FALSE,FALSE,,,,
+Cabo Verde,CPV,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,604461,FALSE,,FALSE,FALSE,,,,
+Cambodia,KHM,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,17121847,FALSE,,FALSE,FALSE,,,,
+Cameroon,CMR,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,29394433,FALSE,,FALSE,FALSE,,,,
+Canada,CAN,Europe & North America,North America,High income,High income,FALSE,TRUE,FALSE,40409176,TRUE,2024,TRUE,FALSE,Company registrar,Corporations Canada,Individuals with significant control register,Competent authorities | Obliged entities | General public
+Central African Republic,CAF,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,5915627,FALSE,,FALSE,FALSE,,,,
+Chad,TCD,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,18847148,FALSE,,FALSE,FALSE,,,,
+Chile,CHL,Latin America & Caribbean,Latin America & Caribbean,High income,High income,FALSE,TRUE,FALSE,19658839,FALSE,,FALSE,FALSE,,,,
+China,CHN,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,1410132224,FALSE,,FALSE,FALSE,,,,
+Colombia,COL,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,TRUE,FALSE,52340774,TRUE,2022,FALSE,TRUE,Tax agency,DirecciÃ³n de Impuestos y Aduanas Nacionales (DIAN),Colombia Single Registry of Beneficial Owners (RUB),Registrar | Competent authorities
+Comoros,COM,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,867605,FALSE,,FALSE,FALSE,,,,
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,105625114,FALSE,,FALSE,FALSE,,,,
+"Congo, Rep.",COG,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,6244547,FALSE,,FALSE,FALSE,,,,
+Costa Rica,CRI,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,TRUE,FALSE,5246714,TRUE,2019,FALSE,FALSE,Other,Central Bank of Costa Rica,Registry of Transparency and Final Beneficiaries,Registrar | Competent authorities
+Croatia,HRV,Europe & North America,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,3831518,TRUE,2020,FALSE,FALSE,Company registrar,Financial Agency (FINA),Croatia Register of Beneficial Owners,Registrar | Competent authorities
+Cuba,CUB,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,11174587,FALSE,,FALSE,FALSE,,,,
+Cyprus,CYP,Europe & North America,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,1268467,TRUE,2022,FALSE,FALSE,Company registrar,Department of Registrar of Companies and Intellectual Property,Cyprus Register of Beneficial Owners,Registrar | Competent authorities | Obliged entities
+Czechia,CZE,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,10878823,TRUE,2021,TRUE,FALSE,Other,Ministry of Justice,Information System of Real Owners,General public | Registrar | Competent authorities
+Côte d’Ivoire,CIV,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,29603302,FALSE,,FALSE,FALSE,,,,
+Denmark,DNK,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,5972149,TRUE,2017,TRUE,FALSE,Company registrar,Danish Business Authority (DBA),"Central Business Register (Centrale Virksomhedsregister, CVR)",General public | Competent authorities | Obliged entities
+Djibouti,DJI,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,1152329,FALSE,,FALSE,FALSE,,,,
+Dominican Republic,DOM,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,11434005,FALSE,,FALSE,FALSE,,,,
+Ecuador,ECU,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,18377367,FALSE,,FALSE,FALSE,,,,
+"Egypt, Arab Rep.",EGY,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,114484252,TRUE,2020,FALSE,FALSE,Company registrar,Commercial Register Authority,Egypt,Registrar
+El Salvador,SLV,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,6396289,FALSE,,FALSE,FALSE,,,,
+Equatorial Guinea,GNQ,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,1754993,FALSE,,FALSE,FALSE,,,,
+Eritrea,ERI,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,3817651,FALSE,,FALSE,FALSE,,,,
+Estonia,EST,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,1361835,TRUE,2018,TRUE,FALSE,Company registrar,Centre of Registers and Information Systems (MoJ),e-Business Register,Competent authorities | Registrar | General public
+Eswatini,SWZ,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,1222075,FALSE,,FALSE,FALSE,,,,
+Ethiopia,ETH,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,129719719,FALSE,,FALSE,FALSE,,,,
+Fiji,FJI,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,943072,FALSE,,FALSE,FALSE,,,,
+Finland,FIN,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,5586664,TRUE,2019,FALSE,FALSE,Other,Finnish Patent and Registration Office,Finland Register of Companies,Competent authorities | Obliged entities | Registrar | Civil society
+France,FRA,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,68288544,TRUE,2018,TRUE,FALSE,Company registrar,Commercial Register (Institut national de la propriÃ©tÃ© intellectuelle:Â INPI),National Institute of Industrial Property,General public | Competent authorities | Registrar | Civil society | Non-competent authorities
+Gabon,GAB,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,2484557,FALSE,,FALSE,FALSE,,,,
+"Gambia, The",GMB,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,2841803,FALSE,,FALSE,FALSE,,,,
+Georgia,GEO,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,3753368,FALSE,,FALSE,FALSE,,,,
+Germany,DEU,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,84378888,TRUE,2017,FALSE,FALSE,Other,BundesanzeigerÂ Verlag (Federal Bulletin Publishing Company),Transparency Register (Transparenzregister),Competent authorities | Registrar | Obliged entities | Civil society
+Ghana,GHA,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,34777522,TRUE,2020,TRUE,FALSE,Company registrar,Office of Registrar Companies,Central Register,Competent authorities | Registrar | General public
+Greece,GRC,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,10319099,TRUE,2021,FALSE,FALSE,,,Single Digital Portal,Competent authorities | Obliged entities | Registrar
+Guatemala,GTM,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,17869564,FALSE,,FALSE,FALSE,,,,
+Guinea,GIN,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,14528770,FALSE,,FALSE,FALSE,,,,
+Guinea-Bissau,GNB,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,2197149,FALSE,,FALSE,FALSE,,,,
+Guyana,GUY,Latin America & Caribbean,Latin America & Caribbean,High income,High income,FALSE,FALSE,FALSE,819594,FALSE,,FALSE,FALSE,,,,
+Haiti,HTI,Latin America & Caribbean,Latin America & Caribbean,Lower middle income,Developing,TRUE,FALSE,FALSE,11867030,FALSE,,FALSE,FALSE,,,,
+Honduras,HND,Latin America & Caribbean,Latin America & Caribbean,Lower middle income,Developing,TRUE,FALSE,FALSE,10759406,FALSE,,FALSE,FALSE,,,,
+"Hong Kong SAR, China",HKG,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,FALSE,TRUE,7538601,FALSE,,FALSE,FALSE,,,,
+Hungary,HUN,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,9449423,TRUE,2021,TRUE,TRUE,Tax agency,"National Tax and Customs Administration (Nemzeti AdÃ³- Ã©s VÃ¡mhivatal, NAV)",UBO Register,Obliged entities | Registrar | General public | Competent authorities | Civil society
+Iceland,ISL,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,395990,TRUE,2019,TRUE,TRUE,Tax agency,Directorate of Internal Revenue,Register of Enterprises,Competent authorities | Registrar | General public
+India,IND,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,1441719852,TRUE,2018,FALSE,FALSE,Company registrar,Ministry of Corporate Affairs: Registrar of Companies,India BO register,Registrar | Competent authorities
+Indonesia,IDN,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,279798049,TRUE,2019,TRUE,FALSE,Other,Ministry of Law and Human Rights,Directory of Industrial Companies,Competent authorities | Registrar | General public
+"Iran, Islamic Rep.",IRN,Middle East & North Africa,Middle East & North Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,89809781,FALSE,,FALSE,FALSE,,,,
+Iraq,IRQ,Middle East & North Africa,Middle East & North Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,46523657,FALSE,,FALSE,FALSE,,,,
+Ireland,IRL,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,TRUE,5294808,TRUE,2019,FALSE,FALSE,Company registrar,Companies Registration Office (CRO),Register of Beneficial Owners (RBO),Competent authorities | Obliged entities | Registrar
+Israel,ISR,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,TRUE,FALSE,9900172,FALSE,,FALSE,FALSE,,,,
+Italy,ITA,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,58561164,TRUE,2023,TRUE,FALSE,Other,Italian Chamber of Commerce,Register of Beneficial Ownership of Companies (Registro dei Beneficiari Effettivi delle SocietÃ ),Competent authorities | Obliged entities | General public
+Jamaica,JAM,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,2824738,TRUE,2023,FALSE,FALSE,Company registrar,Companies Office of Jamaica (COJ),Jamaica Beneficial Ownership Registry,Competent authorities | Obliged entities | Non-obliged entities | Foreign competent authorities | Non-competent authorities
+Japan,JPN,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,TRUE,FALSE,123763600,TRUE,2022,FALSE,FALSE,Company registrar,Ministry of Justice: Commercial Registry Office,Beneficial Ownership of Legal Persons List System,Competent authorities
+Jordan,JOR,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,11384922,FALSE,,FALSE,FALSE,,,,
+Kazakhstan,KAZ,Asia & Pacific,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,20138360,TRUE,2023,FALSE,FALSE,,Ministry of Justice (SDLE),Register,Registrar | Competent authorities
+Kenya,KEN,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,56203030,TRUE,2020,TRUE,FALSE,Company registrar,Business Registration Service (BRS),Business Registration Service (BRS),Competent authorities | Registrar | General public | Non-competent authorities
+"Korea, Dem. People's Rep.",PRK,Asia & Pacific,East Asia & Pacific,Low income,Developing,TRUE,FALSE,FALSE,26244582,FALSE,,FALSE,FALSE,,,,
+"Korea, Rep.",KOR,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,TRUE,FALSE,51630832,FALSE,,FALSE,FALSE,,,,
+Kosovo,XKX,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,1760466,FALSE,,FALSE,FALSE,,,,
+Kuwait,KWT,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,4349380,TRUE,2025,FALSE,FALSE,Company registrar,Commercial Register,Kuwait beneficial ownership register,
+Kyrgyz Republic,KGZ,Asia & Pacific,Europe & Central Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,7212168,FALSE,,FALSE,FALSE,,,,
+Lao PDR,LAO,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,7736681,FALSE,,FALSE,FALSE,,,,
+Latvia,LVA,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,1861411,TRUE,2017,TRUE,FALSE,Company registrar,Register of Enterprises,Register of Enterprises,Competent authorities | Registrar | General public | Civil society
+Lebanon,LBN,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,5219044,FALSE,,FALSE,FALSE,,,,
+Lesotho,LSO,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,2356083,FALSE,,FALSE,FALSE,,,,
+Liberia,LBR,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,5536949,FALSE,,FALSE,FALSE,,,,
+Libya,LBY,Middle East & North Africa,Middle East & North Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,6964197,FALSE,,FALSE,FALSE,,,,
+Lithuania,LTU,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,2845566,TRUE,2022,TRUE,FALSE,,,Information System of Legal Entities Participants (JADIS),General public | Competent authorities | Registrar
+Luxembourg,LUX,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,TRUE,675135,TRUE,2019,FALSE,FALSE,Company registrar,Luxembourg Business Registration (LBR),"Beneficial Ownership Register (Registre de BÃ©nÃ©ficiaires Effectifs, RBE)",Obliged entities | Registrar | Competent authorities
+Madagascar,MDG,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,31056610,FALSE,,FALSE,FALSE,,,,
+Malawi,MWI,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,21475962,TRUE,2022,TRUE,FALSE,Company registrar,Department of the Registrar General (DRG),Malawi beneficial ownership register,Registrar | Competent authorities | General public
+Malaysia,MYS,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,34671895,TRUE,2024,TRUE,FALSE,Company registrar,Companies Commission of Malaysia (SSM),Electronic Beneficial Ownership System (e-BOS),Competent authorities | General public
+Maldives,MDV,Asia & Pacific,South Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,517887,FALSE,,FALSE,FALSE,,,,
+Mali,MLI,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,24015789,FALSE,,FALSE,FALSE,,,,
+Malta,MLT,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,TRUE,554617,TRUE,2018,FALSE,FALSE,Company registrar,Malta Business Registry (MBR),Malta Business Registry,Competent authorities | Registrar | Obliged entities
+Mauritania,MRT,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,4993922,FALSE,,FALSE,FALSE,,,,
+Mauritius,MUS,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,1262292,TRUE,2020,FALSE,FALSE,Company registrar,Corporate and Business Registration Department (CBRD),BO Register,Competent authorities | Registrar
+Mexico,MEX,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,TRUE,FALSE,129388467,FALSE,,FALSE,FALSE,,,,
+Moldova,MDA,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,2397965,FALSE,,FALSE,FALSE,,,,
+Monaco,MCO,Europe & North America,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,36157,TRUE,2018,TRUE,FALSE,Company registrar,Directory of Trade and Industry (RCI),Beneficial Ownership Register (Registre des bÃ©nÃ©ficiaires effectifs),Competent authorities | Registrar | Obliged entities | General public
+Mongolia,MNG,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,3493629,TRUE,2022,TRUE,FALSE,Company registrar,General Authority for State Registration,Mongolia General Authority for State Registration,General public | Registrar | Competent authorities
+Montenegro,MNE,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,615708,FALSE,,FALSE,FALSE,,,,
+Morocco,MAR,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,38211459,TRUE,2022,TRUE,FALSE,Company registrar,Moroccan Office for Commercial and Industrial Property (OMPIC),"Public Beneficial Ownership Register (Registre public des BÃ©nÃ©ficiaires Effectifs, RBE)",General public | Registrar | Competent authorities | Obliged entities
+Mozambique,MOZ,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,34858402,FALSE,,FALSE,FALSE,,,,
+Myanmar,MMR,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,54964694,FALSE,,FALSE,FALSE,,,,
+Namibia,NAM,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,2645805,TRUE,2023,TRUE,FALSE,Company registrar,Business and Intellectual Property Agency (BIPA),Business and Intellectual Property Authority beneficial ownership register for companies and close corporations,Competent authorities | General public | Foreign competent authorities
+Nepal,NPL,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,31240315,FALSE,,FALSE,FALSE,,,,
+Netherlands,NLD,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,TRUE,17924550,TRUE,2020,FALSE,FALSE,Company registrar,"Chamber of Commerce (Kamer van Koophandel, KvK)",UBO register,Competent authorities | Registrar
+New Zealand,NZL,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,TRUE,FALSE,5262079,FALSE,,FALSE,FALSE,,,,
+Nicaragua,NIC,Latin America & Caribbean,Latin America & Caribbean,Lower middle income,Developing,TRUE,FALSE,FALSE,7142529,FALSE,,FALSE,FALSE,,,,
+Niger,NER,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,28238972,FALSE,,FALSE,FALSE,,,,
+Nigeria,NGA,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,229152217,TRUE,2022,TRUE,FALSE,Company registrar,Company registrar: Corporate Affairs Commission (CAC),Federal Republic of Nigeria Persons with Significant Control Register,General public | Registrar | Competent authorities
+North Macedonia,MKD,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,1811631,TRUE,2021,TRUE,FALSE,,Central Registry of North Macedonia (CRM),Register of Ultimate Beneficial Owners,Registrar | Competent authorities | General public
+Norway,NOR,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,5558215,TRUE,2024,FALSE,FALSE,Company registrar,The BrÃ¸nnÃ¸ysund Register Centre,Register of Beneficial Owners (Registeret over reelle rettighetshavere),Registrar | Competent authorities | Civil society
+Oman,OMN,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,4713553,FALSE,,FALSE,FALSE,,,,
+Pakistan,PAK,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,245209815,FALSE,,FALSE,FALSE,,,,
+Panama,PAN,Latin America & Caribbean,Latin America & Caribbean,High income,High income,FALSE,FALSE,FALSE,4527961,TRUE,2020,FALSE,FALSE,Other,Superintendencia de Sujetos no Financieros (SSNF),Private and Unique System of Beneficial Owners of Legal Persons of Panama (Sistema Privado y Ãšnico de Beneficiarios Finales de Personas JurÃ­dicas de PanamÃ¡),Competent authorities
+Papua New Guinea,PNG,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,10515788,FALSE,,FALSE,FALSE,,,,
+Paraguay,PRY,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,6947270,TRUE,2020,FALSE,FALSE,,Ministry of Finance,Administrative Registry of Final Beneficiaries of Paraguay,Registrar | Competent authorities
+Peru,PER,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,34683444,FALSE,,FALSE,FALSE,,,,
+Philippines,PHL,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,119106224,TRUE,2018,FALSE,FALSE,Company registrar,Securities and Exchange Commission,Philippine Securities and Exchange Commission,Competent authorities | Registrar
+Poland,POL,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,35992900,TRUE,2019,TRUE,FALSE,Other,Ministry of Public Finance,"Central Register of Beneficial Owners (Centralny Rejestr BeneficjentÃ³w Rzeczywistych, CRBO)",General public | Registrar | Competent authorities
+Portugal,PRT,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,10497224,TRUE,2018,TRUE,FALSE,Company registrar,Institute of Registries and Notaries (Ministry of Justice),Central Register of Effective Beneficiaries (RCBE),Registrar | General public | Competent authorities
+Qatar,QAT,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,2737061,TRUE,2021,FALSE,FALSE,Other,Ministry of Commerce and Industry,Unified Economic Register,Registrar | Competent authorities | Obliged entities | Foreign competent authorities
+Romania,ROU,Europe & North America,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,18837662,TRUE,2019,TRUE,FALSE,Company registrar,National Trade Register Office,"Beneficial Ownership Register (Registrul Beneficiarilor Reali, RBR)",General public | Registrar | Competent authorities | Obliged entities
+Russian Federation,RUS,Asia & Pacific,Europe & Central Asia,High income,High income,FALSE,FALSE,FALSE,143376832,FALSE,,FALSE,FALSE,,,,
+Rwanda,RWA,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,14414910,TRUE,2023,FALSE,FALSE,Other,Rwanda Development Board (RDB),Beneficial Owners Register,Registrar | Competent authorities
+Saudi Arabia,SAU,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,37473929,FALSE,,FALSE,FALSE,,,,
+Senegal,SEN,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,18221567,FALSE,,FALSE,FALSE,,,,
+Serbia,SRB,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,6579187,TRUE,2018,TRUE,FALSE,Company registrar,Serbian Business Registers Agency,Central Records of Beneficial Owners,General public
+Sierra Leone,SLE,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,8977972,FALSE,,FALSE,FALSE,,,,
+Singapore,SGP,Asia & Pacific,East Asia & Pacific,High income,High income,FALSE,FALSE,TRUE,5953785,TRUE,2020,FALSE,FALSE,Company registrar,Accounting and Corporate Regulatory Authority (ACRA),Register of Registrable Controllers (RORC),Registrar | Competent authorities
+Slovak Republic,SVK,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,5347487,TRUE,2018,TRUE,FALSE,Other,Statistical Office of the Slovak Republic,"Register of legal entities, entrepreneurs and public authorities (RPO)",Registrar | Competent authorities | General public
+Slovenia,SVN,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,2119415,TRUE,2019,TRUE,FALSE,Other,Agency of the Republic of Slovenia for Public Legal Records and Related Services,Slovenia Register of Beneficial Owners,General public | Registrar | Competent authorities
+Solomon Islands,SLB,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,756673,FALSE,,FALSE,FALSE,,,,
+Somalia,SOM,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,18706922,FALSE,,FALSE,FALSE,,,,
+South Africa,ZAF,Sub-Saharan Africa,Sub-Saharan Africa,Upper middle income,Developing,TRUE,FALSE,FALSE,61020221,TRUE,2023,FALSE,FALSE,Company registrar,Companies And Intellectual Property Commission (CIPC),Companies and Intellectual Property Commission Beneficial ownership register for companies and close corporations,Registrar | Competent authorities | Obliged entities
+South Sudan,SSD,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,11277092,FALSE,,FALSE,FALSE,,,,
+Spain,ESP,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,48318580,TRUE,2018,TRUE,FALSE,Company registrar,Commercial Registry,"Beneficial Ownership Register (Registro de Titularidades Reales, RETIR)",Registrar | Competent authorities | General public
+Sri Lanka,LKA,Asia & Pacific,South Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,22089812,FALSE,,FALSE,FALSE,,,,
+Sudan,SDN,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,49358228,FALSE,,FALSE,FALSE,,,,
+Suriname,SUR,Latin America & Caribbean,Latin America & Caribbean,Upper middle income,Developing,TRUE,FALSE,FALSE,628785,FALSE,,FALSE,FALSE,,,,
+Sweden,SWE,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,10592565,TRUE,2017,TRUE,FALSE,Company registrar,Bolagsverket (Swedish Companies Registration Office),Register of Real Principals,Registrar | Competent authorities | General public
+Switzerland,CHE,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,TRUE,8900261,FALSE,,FALSE,FALSE,,,,
+Syrian Arab Republic,SYR,Middle East & North Africa,Middle East & North Africa,Low income,Developing,TRUE,FALSE,FALSE,24348053,FALSE,,FALSE,FALSE,,,,
+Tajikistan,TJK,Asia & Pacific,Europe & Central Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,10331513,FALSE,,FALSE,FALSE,,,,
+Tanzania,TZA,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,69419073,TRUE,2021,FALSE,FALSE,,,Business Registration and Licensing Agency,Registrar | Competent authorities
+Thailand,THA,Asia & Pacific,East Asia & Pacific,Upper middle income,Developing,TRUE,FALSE,FALSE,71885799,FALSE,,FALSE,FALSE,,,,
+Timor-Leste,TLS,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,1379883,FALSE,,FALSE,FALSE,,,,
+Togo,TGO,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,9260864,FALSE,,FALSE,FALSE,,,,
+Trinidad and Tobago,TTO,Latin America & Caribbean,Latin America & Caribbean,High income,High income,FALSE,FALSE,FALSE,1538200,FALSE,,FALSE,FALSE,,,,
+Tunisia,TUN,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,12564689,FALSE,,FALSE,FALSE,,,,
+Turkmenistan,TKM,Asia & Pacific,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,6598071,FALSE,,FALSE,FALSE,,,,
+Türkiye,TUR,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,TRUE,FALSE,85756376,TRUE,2021,FALSE,TRUE,Tax agency,Turkish Revenue Administration,UBO Register,Competent authorities
+Uganda,UGA,Sub-Saharan Africa,Sub-Saharan Africa,Low income,Developing,TRUE,FALSE,FALSE,49924252,FALSE,,FALSE,FALSE,,,,
+Ukraine,UKR,Europe & North America,Europe & Central Asia,Upper middle income,Developing,TRUE,FALSE,FALSE,38013272,TRUE,2015,TRUE,FALSE,Company registrar,Unified State Register of Legal Entities (MoJ),Unified State Registry,Registrar | Competent authorities | General public
+United Arab Emirates,ARE,Middle East & North Africa,Middle East & North Africa,High income,High income,FALSE,FALSE,FALSE,9591853,FALSE,,FALSE,FALSE,,,,
+United Kingdom,GBR,Europe & North America,Europe & Central Asia,High income,High income,FALSE,TRUE,FALSE,68556800,TRUE,2016,TRUE,FALSE,Company registrar,Companies House (CH),People with significant control (PSC) Register,General public | Registrar | Competent authorities
+United States,USA,Europe & North America,North America,High income,High income,FALSE,TRUE,FALSE,336610656,TRUE,2024,FALSE,FALSE,FIU,Financial Crimes Enforcement Network (FinCEN),Beneficial Ownership Information System (BOIS),Registrar | Competent authorities | Obliged entities | Non-competent authorities
+Uruguay,URY,Latin America & Caribbean,Latin America & Caribbean,High income,High income,FALSE,FALSE,FALSE,3423316,TRUE,2017,FALSE,FALSE,Regulatory authority,Central Bank of Uruguay (CBU),Uruguay beneficial ownership register,Registrar | Competent authorities
+Uzbekistan,UZB,Asia & Pacific,Europe & Central Asia,Lower middle income,Developing,TRUE,FALSE,FALSE,36936168,FALSE,,FALSE,FALSE,,,,
+"Venezuela, RB",VEN,Latin America & Caribbean,Latin America & Caribbean,,,FALSE,FALSE,FALSE,29395334,FALSE,,FALSE,FALSE,,,,
+Vietnam,VNM,Asia & Pacific,East Asia & Pacific,Lower middle income,Developing,TRUE,FALSE,FALSE,99497680,FALSE,,FALSE,FALSE,,,,
+West Bank and Gaza,PSE,Middle East & North Africa,Middle East & North Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,5284560,FALSE,,FALSE,FALSE,,,,
+"Yemen, Rep.",YEM,Middle East & North Africa,Middle East & North Africa,Low income,Developing,TRUE,FALSE,FALSE,35219853,FALSE,,FALSE,FALSE,,,,
+Zambia,ZMB,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,21134695,TRUE,2019,TRUE,FALSE,Company registrar,Patent And Company Registration Agency (PACRA),Patent And Company Registration Agency,Registrar | Competent authorities | General public
+Zimbabwe,ZWE,Sub-Saharan Africa,Sub-Saharan Africa,Lower middle income,Developing,TRUE,FALSE,FALSE,17020321,FALSE,,FALSE,FALSE,,,,
